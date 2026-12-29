@@ -66,6 +66,7 @@ com\lexpay\api\security\AppUserDetailsService.class
 com\lexpay\api\repository\LawyerRepository.class
 com\lexpay\api\dto\ClientDtos$ClientDetailResponse.class
 com\lexpay\api\repository\BillRepository.class
+com\lexpay\api\service\BillPdfService.class
 com\lexpay\api\service\BillService$Totals.class
 com\lexpay\api\dto\TaskScaleDtos.class
 com\lexpay\api\dto\Summaries$BillOption.class

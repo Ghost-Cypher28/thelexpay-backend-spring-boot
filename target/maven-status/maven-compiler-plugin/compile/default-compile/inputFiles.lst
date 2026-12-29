@@ -70,6 +70,7 @@ C:\Users\waane.mbale\OneDrive - LSA Group\Apps\MLife\personal-projects\lexpay-si
 C:\Users\waane.mbale\OneDrive - LSA Group\Apps\MLife\personal-projects\lexpay-simple-case-management\springboot-api\src\main\java\com\lexpay\api\security\JwtAuthenticationFilter.java
 C:\Users\waane.mbale\OneDrive - LSA Group\Apps\MLife\personal-projects\lexpay-simple-case-management\springboot-api\src\main\java\com\lexpay\api\security\JwtService.java
 C:\Users\waane.mbale\OneDrive - LSA Group\Apps\MLife\personal-projects\lexpay-simple-case-management\springboot-api\src\main\java\com\lexpay\api\service\AuthService.java
+C:\Users\waane.mbale\OneDrive - LSA Group\Apps\MLife\personal-projects\lexpay-simple-case-management\springboot-api\src\main\java\com\lexpay\api\service\BillPdfService.java
 C:\Users\waane.mbale\OneDrive - LSA Group\Apps\MLife\personal-projects\lexpay-simple-case-management\springboot-api\src\main\java\com\lexpay\api\service\BillService.java
 C:\Users\waane.mbale\OneDrive - LSA Group\Apps\MLife\personal-projects\lexpay-simple-case-management\springboot-api\src\main\java\com\lexpay\api\service\CalendarService.java
 C:\Users\waane.mbale\OneDrive - LSA Group\Apps\MLife\personal-projects\lexpay-simple-case-management\springboot-api\src\main\java\com\lexpay\api\service\ClientService.java

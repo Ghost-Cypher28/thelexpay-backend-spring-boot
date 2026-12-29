@@ -195,7 +195,7 @@ All endpoints except `/api/auth/**` require `Authorization: Bearer <token>`.
 | Area | Endpoints |
 | --- | --- |
 | Auth | `POST /api/auth/register`, `/login`, `/verify-email`, `/resend-verification`, `/forgot-password`, `/reset-password` |
-| Bills | `GET/POST /api/bills`; `GET/PUT/DELETE /api/bills/{id}`; `PATCH /{id}/mark-paid`, `/{id}/send`; `POST /export`, `/preview`; `GET /next-case-number` |
+| Bills | `GET/POST /api/bills`; `GET/PUT/DELETE /api/bills/{id}`; `PATCH /{id}/mark-paid`, `/{id}/send`; `GET /{id}/pdf`; `POST /export`, `/preview`; `GET /next-case-number` |
 | Calendar | `GET/POST /api/calendar/events`; `GET/PUT/DELETE /api/calendar/events/{id}`; `GET /api/calendar/bill-options` |
 | Clients | `GET/POST /api/clients`; `GET/PUT/DELETE /api/clients/{id}`; `PATCH /{id}/toggle-status`; `GET /export` |
 | Client types | `GET/POST /api/client-types`; `GET/PUT/DELETE /api/client-types/{id}` |
@@ -209,6 +209,11 @@ All endpoints except `/api/auth/**` require `Authorization: Bearer <token>`.
 
 ## Notes
 
+- **Case numbers**: auto-generated case numbers follow the pattern `YYYY-HP-NNNN` (for example
+  `2025-HP-1382`), incrementing per law firm and year. A case number can also be supplied
+  manually on create/update as long as it matches `YYYY-HP-NNNN`.
+- **Case PDF**: `GET /api/bills/{id}/pdf` returns a downloadable PDF statement with the firm,
+  client, counsel, task breakdown, VAT and totals.
 - **Multi-tenancy**: records are scoped to the caller's law firm; super admins can access all firms.
 - **Schema management**: Hibernate `ddl-auto=update` is convenient for development but not
   versioned. For production MySQL, prefer versioned SQL (`schema.sql`/`data.sql`) with

@@ -53,9 +53,13 @@ import java.util.Objects;
 import java.util.Optional;
 import java.util.Set;
 import java.util.UUID;
+import java.util.regex.Pattern;
 
 @Service
 public class BillService {
+
+    private static final Pattern CASE_NUMBER_PATTERN = Pattern.compile("^\\d{4}-HP-\\d{4}$");
+    private static final String CASE_NUMBER_HINT = "Case number must follow the format YYYY-HP-NNNN (e.g. 2025-HP-1382).";
 
     private static final Map<String, BigDecimal> COMMUNICATION_FEES = Map.of(
             "8.01", new BigDecimal("2467"),
@@ -282,7 +286,7 @@ public class BillService {
         List<TaskResponse> taskResponses = computedTasks.stream().map(this::toTaskResponse).toList();
 
         String caseNumber = request.caseNumber() != null && !request.caseNumber().isBlank()
-                ? request.caseNumber().trim()
+                ? normalizeCaseNumber(request.caseNumber())
                 : generateCaseNumber(firmId);
 
         return new PreviewResponse(
@@ -372,11 +376,7 @@ public class BillService {
     private String resolveCaseNumber(String requested, Long firmId, Long currentBillId) {
         String caseNumber = requested == null || requested.isBlank()
                 ? generateCaseNumber(firmId)
-                : requested.trim();
-
-        if (caseNumber.length() > 255) {
-            throw new BadRequestException("Case number must not exceed 255 characters.");
-        }
+                : normalizeCaseNumber(requested);
 
         boolean exists = currentBillId == null
                 ? billRepository.existsByLawFirm_IdAndCaseNumber(firmId, caseNumber)
@@ -387,21 +387,29 @@ public class BillService {
         return caseNumber;
     }
 
+    private String normalizeCaseNumber(String requested) {
+        String caseNumber = requested.trim().toUpperCase();
+        if (!CASE_NUMBER_PATTERN.matcher(caseNumber).matches()) {
+            throw new BadRequestException(CASE_NUMBER_HINT);
+        }
+        return caseNumber;
+    }
+
     private String generateCaseNumber(Long firmId) {
         String year = String.valueOf(LocalDate.now().getYear());
-        String prefix = year + "/HP/";
+        String prefix = year + "-HP-";
         Optional<Bill> last = billRepository
                 .findTopByLawFirm_IdAndCaseNumberStartingWithOrderByCaseNumberDesc(firmId, prefix);
 
         int sequence = 1;
         if (last.isPresent()) {
-            String[] parts = last.get().getCaseNumber().split("/");
-            if (parts.length >= 3) {
-                try {
-                    sequence = Integer.parseInt(parts[2]) + 1;
-                } catch (NumberFormatException ignored) {
-                    sequence = 1;
-                }
+            String caseNumber = last.get().getCaseNumber();
+            int separator = caseNumber.lastIndexOf('-');
+            String sequencePart = separator >= 0 ? caseNumber.substring(separator + 1) : caseNumber.substring(prefix.length());
+            try {
+                sequence = Integer.parseInt(sequencePart) + 1;
+            } catch (NumberFormatException ignored) {
+                sequence = 1;
             }
         }
         return prefix + String.format("%04d", sequence);

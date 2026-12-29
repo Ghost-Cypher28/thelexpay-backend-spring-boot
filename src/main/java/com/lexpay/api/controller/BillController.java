@@ -9,9 +9,13 @@ import com.lexpay.api.dto.BillDtos.PreviewRequest;
 import com.lexpay.api.dto.BillDtos.PreviewResponse;
 import com.lexpay.api.dto.BillDtos.UpdateBillRequest;
 import com.lexpay.api.dto.MessageResponse;
+import com.lexpay.api.service.BillPdfService;
 import com.lexpay.api.service.BillService;
 import jakarta.validation.Valid;
+import org.springframework.http.HttpHeaders;
 import org.springframework.http.HttpStatus;
+import org.springframework.http.MediaType;
+import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.DeleteMapping;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PatchMapping;
@@ -31,9 +35,11 @@ import java.util.List;
 public class BillController {
 
     private final BillService billService;
+    private final BillPdfService billPdfService;
 
-    public BillController(BillService billService) {
+    public BillController(BillService billService, BillPdfService billPdfService) {
         this.billService = billService;
+        this.billPdfService = billPdfService;
     }
 
     @GetMapping
@@ -86,6 +92,20 @@ public class BillController {
     public NextCaseNumberResponse nextCaseNumber(
              @RequestParam(required = false) Long lawFirmId) {
         return billService.nextCaseNumber(lawFirmId);
+    }
+
+    @GetMapping("/{id}/pdf")
+    public ResponseEntity<byte[]> downloadPdf(@PathVariable Long id) {
+        BillResponse bill = billService.get(id);
+        byte[] pdf = billPdfService.generate(bill);
+        String safeCaseNumber = bill.caseNumber() == null
+                ? "case"
+                : bill.caseNumber().replaceAll("[^A-Za-z0-9._-]", "-");
+        return ResponseEntity.ok()
+                .header(HttpHeaders.CONTENT_DISPOSITION,
+                        "attachment; filename=\"case-" + safeCaseNumber + ".pdf\"")
+                .contentType(MediaType.APPLICATION_PDF)
+                .body(pdf);
     }
 
     @PostMapping("/preview")
