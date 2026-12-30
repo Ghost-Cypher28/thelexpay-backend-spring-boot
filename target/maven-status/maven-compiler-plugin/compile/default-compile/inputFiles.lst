@@ -1,85 +1,85 @@
-C:\Users\waane.mbale\OneDrive - LSA Group\Apps\MLife\personal-projects\lexpay-simple-case-management\springboot-api\src\main\java\com\lexpay\api\bootstrap\DataSeeder.java
-C:\Users\waane.mbale\OneDrive - LSA Group\Apps\MLife\personal-projects\lexpay-simple-case-management\springboot-api\src\main\java\com\lexpay\api\common\ApiError.java
-C:\Users\waane.mbale\OneDrive - LSA Group\Apps\MLife\personal-projects\lexpay-simple-case-management\springboot-api\src\main\java\com\lexpay\api\common\exception\BadRequestException.java
-C:\Users\waane.mbale\OneDrive - LSA Group\Apps\MLife\personal-projects\lexpay-simple-case-management\springboot-api\src\main\java\com\lexpay\api\common\exception\ConflictException.java
-C:\Users\waane.mbale\OneDrive - LSA Group\Apps\MLife\personal-projects\lexpay-simple-case-management\springboot-api\src\main\java\com\lexpay\api\common\exception\ForbiddenException.java
-C:\Users\waane.mbale\OneDrive - LSA Group\Apps\MLife\personal-projects\lexpay-simple-case-management\springboot-api\src\main\java\com\lexpay\api\common\exception\NotFoundException.java
-C:\Users\waane.mbale\OneDrive - LSA Group\Apps\MLife\personal-projects\lexpay-simple-case-management\springboot-api\src\main\java\com\lexpay\api\common\GlobalExceptionHandler.java
-C:\Users\waane.mbale\OneDrive - LSA Group\Apps\MLife\personal-projects\lexpay-simple-case-management\springboot-api\src\main\java\com\lexpay\api\common\PageResponse.java
-C:\Users\waane.mbale\OneDrive - LSA Group\Apps\MLife\personal-projects\lexpay-simple-case-management\springboot-api\src\main\java\com\lexpay\api\common\Paging.java
-C:\Users\waane.mbale\OneDrive - LSA Group\Apps\MLife\personal-projects\lexpay-simple-case-management\springboot-api\src\main\java\com\lexpay\api\config\SecurityConfig.java
-C:\Users\waane.mbale\OneDrive - LSA Group\Apps\MLife\personal-projects\lexpay-simple-case-management\springboot-api\src\main\java\com\lexpay\api\controller\AuthController.java
-C:\Users\waane.mbale\OneDrive - LSA Group\Apps\MLife\personal-projects\lexpay-simple-case-management\springboot-api\src\main\java\com\lexpay\api\controller\BillController.java
-C:\Users\waane.mbale\OneDrive - LSA Group\Apps\MLife\personal-projects\lexpay-simple-case-management\springboot-api\src\main\java\com\lexpay\api\controller\CalendarController.java
-C:\Users\waane.mbale\OneDrive - LSA Group\Apps\MLife\personal-projects\lexpay-simple-case-management\springboot-api\src\main\java\com\lexpay\api\controller\ClientController.java
-C:\Users\waane.mbale\OneDrive - LSA Group\Apps\MLife\personal-projects\lexpay-simple-case-management\springboot-api\src\main\java\com\lexpay\api\controller\ClientTypeController.java
-C:\Users\waane.mbale\OneDrive - LSA Group\Apps\MLife\personal-projects\lexpay-simple-case-management\springboot-api\src\main\java\com\lexpay\api\controller\DashboardController.java
-C:\Users\waane.mbale\OneDrive - LSA Group\Apps\MLife\personal-projects\lexpay-simple-case-management\springboot-api\src\main\java\com\lexpay\api\controller\LawFirmController.java
-C:\Users\waane.mbale\OneDrive - LSA Group\Apps\MLife\personal-projects\lexpay-simple-case-management\springboot-api\src\main\java\com\lexpay\api\controller\LawyerController.java
-C:\Users\waane.mbale\OneDrive - LSA Group\Apps\MLife\personal-projects\lexpay-simple-case-management\springboot-api\src\main\java\com\lexpay\api\controller\ProfileController.java
-C:\Users\waane.mbale\OneDrive - LSA Group\Apps\MLife\personal-projects\lexpay-simple-case-management\springboot-api\src\main\java\com\lexpay\api\controller\TaskScaleController.java
-C:\Users\waane.mbale\OneDrive - LSA Group\Apps\MLife\personal-projects\lexpay-simple-case-management\springboot-api\src\main\java\com\lexpay\api\controller\TransactionController.java
-C:\Users\waane.mbale\OneDrive - LSA Group\Apps\MLife\personal-projects\lexpay-simple-case-management\springboot-api\src\main\java\com\lexpay\api\controller\UserController.java
-C:\Users\waane.mbale\OneDrive - LSA Group\Apps\MLife\personal-projects\lexpay-simple-case-management\springboot-api\src\main\java\com\lexpay\api\dto\AuthDtos.java
-C:\Users\waane.mbale\OneDrive - LSA Group\Apps\MLife\personal-projects\lexpay-simple-case-management\springboot-api\src\main\java\com\lexpay\api\dto\BillDtos.java
-C:\Users\waane.mbale\OneDrive - LSA Group\Apps\MLife\personal-projects\lexpay-simple-case-management\springboot-api\src\main\java\com\lexpay\api\dto\CalendarDtos.java
-C:\Users\waane.mbale\OneDrive - LSA Group\Apps\MLife\personal-projects\lexpay-simple-case-management\springboot-api\src\main\java\com\lexpay\api\dto\ClientDtos.java
-C:\Users\waane.mbale\OneDrive - LSA Group\Apps\MLife\personal-projects\lexpay-simple-case-management\springboot-api\src\main\java\com\lexpay\api\dto\ClientTypeDtos.java
-C:\Users\waane.mbale\OneDrive - LSA Group\Apps\MLife\personal-projects\lexpay-simple-case-management\springboot-api\src\main\java\com\lexpay\api\dto\DashboardDtos.java
-C:\Users\waane.mbale\OneDrive - LSA Group\Apps\MLife\personal-projects\lexpay-simple-case-management\springboot-api\src\main\java\com\lexpay\api\dto\LawFirmDtos.java
-C:\Users\waane.mbale\OneDrive - LSA Group\Apps\MLife\personal-projects\lexpay-simple-case-management\springboot-api\src\main\java\com\lexpay\api\dto\LawyerDtos.java
-C:\Users\waane.mbale\OneDrive - LSA Group\Apps\MLife\personal-projects\lexpay-simple-case-management\springboot-api\src\main\java\com\lexpay\api\dto\MessageResponse.java
-C:\Users\waane.mbale\OneDrive - LSA Group\Apps\MLife\personal-projects\lexpay-simple-case-management\springboot-api\src\main\java\com\lexpay\api\dto\Summaries.java
-C:\Users\waane.mbale\OneDrive - LSA Group\Apps\MLife\personal-projects\lexpay-simple-case-management\springboot-api\src\main\java\com\lexpay\api\dto\TaskScaleDtos.java
-C:\Users\waane.mbale\OneDrive - LSA Group\Apps\MLife\personal-projects\lexpay-simple-case-management\springboot-api\src\main\java\com\lexpay\api\dto\TransactionDtos.java
-C:\Users\waane.mbale\OneDrive - LSA Group\Apps\MLife\personal-projects\lexpay-simple-case-management\springboot-api\src\main\java\com\lexpay\api\dto\UserDtos.java
-C:\Users\waane.mbale\OneDrive - LSA Group\Apps\MLife\personal-projects\lexpay-simple-case-management\springboot-api\src\main\java\com\lexpay\api\entity\Bill.java
-C:\Users\waane.mbale\OneDrive - LSA Group\Apps\MLife\personal-projects\lexpay-simple-case-management\springboot-api\src\main\java\com\lexpay\api\entity\CalendarEvent.java
-C:\Users\waane.mbale\OneDrive - LSA Group\Apps\MLife\personal-projects\lexpay-simple-case-management\springboot-api\src\main\java\com\lexpay\api\entity\Client.java
-C:\Users\waane.mbale\OneDrive - LSA Group\Apps\MLife\personal-projects\lexpay-simple-case-management\springboot-api\src\main\java\com\lexpay\api\entity\ClientType.java
-C:\Users\waane.mbale\OneDrive - LSA Group\Apps\MLife\personal-projects\lexpay-simple-case-management\springboot-api\src\main\java\com\lexpay\api\entity\enums\BillStatus.java
-C:\Users\waane.mbale\OneDrive - LSA Group\Apps\MLife\personal-projects\lexpay-simple-case-management\springboot-api\src\main\java\com\lexpay\api\entity\enums\EntityStatus.java
-C:\Users\waane.mbale\OneDrive - LSA Group\Apps\MLife\personal-projects\lexpay-simple-case-management\springboot-api\src\main\java\com\lexpay\api\entity\enums\PaymentMethod.java
-C:\Users\waane.mbale\OneDrive - LSA Group\Apps\MLife\personal-projects\lexpay-simple-case-management\springboot-api\src\main\java\com\lexpay\api\entity\enums\TransactionStatus.java
-C:\Users\waane.mbale\OneDrive - LSA Group\Apps\MLife\personal-projects\lexpay-simple-case-management\springboot-api\src\main\java\com\lexpay\api\entity\enums\UserRole.java
-C:\Users\waane.mbale\OneDrive - LSA Group\Apps\MLife\personal-projects\lexpay-simple-case-management\springboot-api\src\main\java\com\lexpay\api\entity\enums\UserStatus.java
-C:\Users\waane.mbale\OneDrive - LSA Group\Apps\MLife\personal-projects\lexpay-simple-case-management\springboot-api\src\main\java\com\lexpay\api\entity\LawFirm.java
-C:\Users\waane.mbale\OneDrive - LSA Group\Apps\MLife\personal-projects\lexpay-simple-case-management\springboot-api\src\main\java\com\lexpay\api\entity\Lawyer.java
-C:\Users\waane.mbale\OneDrive - LSA Group\Apps\MLife\personal-projects\lexpay-simple-case-management\springboot-api\src\main\java\com\lexpay\api\entity\PasswordResetToken.java
-C:\Users\waane.mbale\OneDrive - LSA Group\Apps\MLife\personal-projects\lexpay-simple-case-management\springboot-api\src\main\java\com\lexpay\api\entity\SubTask.java
-C:\Users\waane.mbale\OneDrive - LSA Group\Apps\MLife\personal-projects\lexpay-simple-case-management\springboot-api\src\main\java\com\lexpay\api\entity\Task.java
-C:\Users\waane.mbale\OneDrive - LSA Group\Apps\MLife\personal-projects\lexpay-simple-case-management\springboot-api\src\main\java\com\lexpay\api\entity\TaskScale.java
-C:\Users\waane.mbale\OneDrive - LSA Group\Apps\MLife\personal-projects\lexpay-simple-case-management\springboot-api\src\main\java\com\lexpay\api\entity\Transaction.java
-C:\Users\waane.mbale\OneDrive - LSA Group\Apps\MLife\personal-projects\lexpay-simple-case-management\springboot-api\src\main\java\com\lexpay\api\entity\User.java
-C:\Users\waane.mbale\OneDrive - LSA Group\Apps\MLife\personal-projects\lexpay-simple-case-management\springboot-api\src\main\java\com\lexpay\api\LexPayApiApplication.java
-C:\Users\waane.mbale\OneDrive - LSA Group\Apps\MLife\personal-projects\lexpay-simple-case-management\springboot-api\src\main\java\com\lexpay\api\repository\BillRepository.java
-C:\Users\waane.mbale\OneDrive - LSA Group\Apps\MLife\personal-projects\lexpay-simple-case-management\springboot-api\src\main\java\com\lexpay\api\repository\CalendarEventRepository.java
-C:\Users\waane.mbale\OneDrive - LSA Group\Apps\MLife\personal-projects\lexpay-simple-case-management\springboot-api\src\main\java\com\lexpay\api\repository\ClientRepository.java
-C:\Users\waane.mbale\OneDrive - LSA Group\Apps\MLife\personal-projects\lexpay-simple-case-management\springboot-api\src\main\java\com\lexpay\api\repository\ClientTypeRepository.java
-C:\Users\waane.mbale\OneDrive - LSA Group\Apps\MLife\personal-projects\lexpay-simple-case-management\springboot-api\src\main\java\com\lexpay\api\repository\LawFirmRepository.java
-C:\Users\waane.mbale\OneDrive - LSA Group\Apps\MLife\personal-projects\lexpay-simple-case-management\springboot-api\src\main\java\com\lexpay\api\repository\LawyerRepository.java
-C:\Users\waane.mbale\OneDrive - LSA Group\Apps\MLife\personal-projects\lexpay-simple-case-management\springboot-api\src\main\java\com\lexpay\api\repository\PasswordResetTokenRepository.java
-C:\Users\waane.mbale\OneDrive - LSA Group\Apps\MLife\personal-projects\lexpay-simple-case-management\springboot-api\src\main\java\com\lexpay\api\repository\SubTaskRepository.java
-C:\Users\waane.mbale\OneDrive - LSA Group\Apps\MLife\personal-projects\lexpay-simple-case-management\springboot-api\src\main\java\com\lexpay\api\repository\TaskRepository.java
-C:\Users\waane.mbale\OneDrive - LSA Group\Apps\MLife\personal-projects\lexpay-simple-case-management\springboot-api\src\main\java\com\lexpay\api\repository\TaskScaleRepository.java
-C:\Users\waane.mbale\OneDrive - LSA Group\Apps\MLife\personal-projects\lexpay-simple-case-management\springboot-api\src\main\java\com\lexpay\api\repository\TransactionRepository.java
-C:\Users\waane.mbale\OneDrive - LSA Group\Apps\MLife\personal-projects\lexpay-simple-case-management\springboot-api\src\main\java\com\lexpay\api\repository\UserRepository.java
-C:\Users\waane.mbale\OneDrive - LSA Group\Apps\MLife\personal-projects\lexpay-simple-case-management\springboot-api\src\main\java\com\lexpay\api\security\AppUserDetailsService.java
-C:\Users\waane.mbale\OneDrive - LSA Group\Apps\MLife\personal-projects\lexpay-simple-case-management\springboot-api\src\main\java\com\lexpay\api\security\AuthUser.java
-C:\Users\waane.mbale\OneDrive - LSA Group\Apps\MLife\personal-projects\lexpay-simple-case-management\springboot-api\src\main\java\com\lexpay\api\security\CurrentUser.java
-C:\Users\waane.mbale\OneDrive - LSA Group\Apps\MLife\personal-projects\lexpay-simple-case-management\springboot-api\src\main\java\com\lexpay\api\security\JwtAuthenticationFilter.java
-C:\Users\waane.mbale\OneDrive - LSA Group\Apps\MLife\personal-projects\lexpay-simple-case-management\springboot-api\src\main\java\com\lexpay\api\security\JwtService.java
-C:\Users\waane.mbale\OneDrive - LSA Group\Apps\MLife\personal-projects\lexpay-simple-case-management\springboot-api\src\main\java\com\lexpay\api\service\AuthService.java
-C:\Users\waane.mbale\OneDrive - LSA Group\Apps\MLife\personal-projects\lexpay-simple-case-management\springboot-api\src\main\java\com\lexpay\api\service\BillPdfService.java
-C:\Users\waane.mbale\OneDrive - LSA Group\Apps\MLife\personal-projects\lexpay-simple-case-management\springboot-api\src\main\java\com\lexpay\api\service\BillService.java
-C:\Users\waane.mbale\OneDrive - LSA Group\Apps\MLife\personal-projects\lexpay-simple-case-management\springboot-api\src\main\java\com\lexpay\api\service\CalendarService.java
-C:\Users\waane.mbale\OneDrive - LSA Group\Apps\MLife\personal-projects\lexpay-simple-case-management\springboot-api\src\main\java\com\lexpay\api\service\ClientService.java
-C:\Users\waane.mbale\OneDrive - LSA Group\Apps\MLife\personal-projects\lexpay-simple-case-management\springboot-api\src\main\java\com\lexpay\api\service\ClientTypeService.java
-C:\Users\waane.mbale\OneDrive - LSA Group\Apps\MLife\personal-projects\lexpay-simple-case-management\springboot-api\src\main\java\com\lexpay\api\service\DashboardService.java
-C:\Users\waane.mbale\OneDrive - LSA Group\Apps\MLife\personal-projects\lexpay-simple-case-management\springboot-api\src\main\java\com\lexpay\api\service\DtoMapper.java
-C:\Users\waane.mbale\OneDrive - LSA Group\Apps\MLife\personal-projects\lexpay-simple-case-management\springboot-api\src\main\java\com\lexpay\api\service\LawFirmService.java
-C:\Users\waane.mbale\OneDrive - LSA Group\Apps\MLife\personal-projects\lexpay-simple-case-management\springboot-api\src\main\java\com\lexpay\api\service\LawyerService.java
-C:\Users\waane.mbale\OneDrive - LSA Group\Apps\MLife\personal-projects\lexpay-simple-case-management\springboot-api\src\main\java\com\lexpay\api\service\ProfileService.java
-C:\Users\waane.mbale\OneDrive - LSA Group\Apps\MLife\personal-projects\lexpay-simple-case-management\springboot-api\src\main\java\com\lexpay\api\service\TaskScaleService.java
-C:\Users\waane.mbale\OneDrive - LSA Group\Apps\MLife\personal-projects\lexpay-simple-case-management\springboot-api\src\main\java\com\lexpay\api\service\TransactionService.java
-C:\Users\waane.mbale\OneDrive - LSA Group\Apps\MLife\personal-projects\lexpay-simple-case-management\springboot-api\src\main\java\com\lexpay\api\service\UserService.java
+/Users/air/Desktop/projects/backend sites/thelexpay-backend-spring-boot/src/main/java/com/lexpay/api/LexPayApiApplication.java
+/Users/air/Desktop/projects/backend sites/thelexpay-backend-spring-boot/src/main/java/com/lexpay/api/bootstrap/DataSeeder.java
+/Users/air/Desktop/projects/backend sites/thelexpay-backend-spring-boot/src/main/java/com/lexpay/api/common/ApiError.java
+/Users/air/Desktop/projects/backend sites/thelexpay-backend-spring-boot/src/main/java/com/lexpay/api/common/GlobalExceptionHandler.java
+/Users/air/Desktop/projects/backend sites/thelexpay-backend-spring-boot/src/main/java/com/lexpay/api/common/PageResponse.java
+/Users/air/Desktop/projects/backend sites/thelexpay-backend-spring-boot/src/main/java/com/lexpay/api/common/Paging.java
+/Users/air/Desktop/projects/backend sites/thelexpay-backend-spring-boot/src/main/java/com/lexpay/api/common/exception/BadRequestException.java
+/Users/air/Desktop/projects/backend sites/thelexpay-backend-spring-boot/src/main/java/com/lexpay/api/common/exception/ConflictException.java
+/Users/air/Desktop/projects/backend sites/thelexpay-backend-spring-boot/src/main/java/com/lexpay/api/common/exception/ForbiddenException.java
+/Users/air/Desktop/projects/backend sites/thelexpay-backend-spring-boot/src/main/java/com/lexpay/api/common/exception/NotFoundException.java
+/Users/air/Desktop/projects/backend sites/thelexpay-backend-spring-boot/src/main/java/com/lexpay/api/config/SecurityConfig.java
+/Users/air/Desktop/projects/backend sites/thelexpay-backend-spring-boot/src/main/java/com/lexpay/api/controller/AuthController.java
+/Users/air/Desktop/projects/backend sites/thelexpay-backend-spring-boot/src/main/java/com/lexpay/api/controller/BillController.java
+/Users/air/Desktop/projects/backend sites/thelexpay-backend-spring-boot/src/main/java/com/lexpay/api/controller/CalendarController.java
+/Users/air/Desktop/projects/backend sites/thelexpay-backend-spring-boot/src/main/java/com/lexpay/api/controller/ClientController.java
+/Users/air/Desktop/projects/backend sites/thelexpay-backend-spring-boot/src/main/java/com/lexpay/api/controller/ClientTypeController.java
+/Users/air/Desktop/projects/backend sites/thelexpay-backend-spring-boot/src/main/java/com/lexpay/api/controller/DashboardController.java
+/Users/air/Desktop/projects/backend sites/thelexpay-backend-spring-boot/src/main/java/com/lexpay/api/controller/LawFirmController.java
+/Users/air/Desktop/projects/backend sites/thelexpay-backend-spring-boot/src/main/java/com/lexpay/api/controller/LawyerController.java
+/Users/air/Desktop/projects/backend sites/thelexpay-backend-spring-boot/src/main/java/com/lexpay/api/controller/ProfileController.java
+/Users/air/Desktop/projects/backend sites/thelexpay-backend-spring-boot/src/main/java/com/lexpay/api/controller/TaskScaleController.java
+/Users/air/Desktop/projects/backend sites/thelexpay-backend-spring-boot/src/main/java/com/lexpay/api/controller/TransactionController.java
+/Users/air/Desktop/projects/backend sites/thelexpay-backend-spring-boot/src/main/java/com/lexpay/api/controller/UserController.java
+/Users/air/Desktop/projects/backend sites/thelexpay-backend-spring-boot/src/main/java/com/lexpay/api/dto/AuthDtos.java
+/Users/air/Desktop/projects/backend sites/thelexpay-backend-spring-boot/src/main/java/com/lexpay/api/dto/BillDtos.java
+/Users/air/Desktop/projects/backend sites/thelexpay-backend-spring-boot/src/main/java/com/lexpay/api/dto/CalendarDtos.java
+/Users/air/Desktop/projects/backend sites/thelexpay-backend-spring-boot/src/main/java/com/lexpay/api/dto/ClientDtos.java
+/Users/air/Desktop/projects/backend sites/thelexpay-backend-spring-boot/src/main/java/com/lexpay/api/dto/ClientTypeDtos.java
+/Users/air/Desktop/projects/backend sites/thelexpay-backend-spring-boot/src/main/java/com/lexpay/api/dto/DashboardDtos.java
+/Users/air/Desktop/projects/backend sites/thelexpay-backend-spring-boot/src/main/java/com/lexpay/api/dto/LawFirmDtos.java
+/Users/air/Desktop/projects/backend sites/thelexpay-backend-spring-boot/src/main/java/com/lexpay/api/dto/LawyerDtos.java
+/Users/air/Desktop/projects/backend sites/thelexpay-backend-spring-boot/src/main/java/com/lexpay/api/dto/MessageResponse.java
+/Users/air/Desktop/projects/backend sites/thelexpay-backend-spring-boot/src/main/java/com/lexpay/api/dto/Summaries.java
+/Users/air/Desktop/projects/backend sites/thelexpay-backend-spring-boot/src/main/java/com/lexpay/api/dto/TaskScaleDtos.java
+/Users/air/Desktop/projects/backend sites/thelexpay-backend-spring-boot/src/main/java/com/lexpay/api/dto/TransactionDtos.java
+/Users/air/Desktop/projects/backend sites/thelexpay-backend-spring-boot/src/main/java/com/lexpay/api/dto/UserDtos.java
+/Users/air/Desktop/projects/backend sites/thelexpay-backend-spring-boot/src/main/java/com/lexpay/api/entity/Bill.java
+/Users/air/Desktop/projects/backend sites/thelexpay-backend-spring-boot/src/main/java/com/lexpay/api/entity/CalendarEvent.java
+/Users/air/Desktop/projects/backend sites/thelexpay-backend-spring-boot/src/main/java/com/lexpay/api/entity/Client.java
+/Users/air/Desktop/projects/backend sites/thelexpay-backend-spring-boot/src/main/java/com/lexpay/api/entity/ClientType.java
+/Users/air/Desktop/projects/backend sites/thelexpay-backend-spring-boot/src/main/java/com/lexpay/api/entity/LawFirm.java
+/Users/air/Desktop/projects/backend sites/thelexpay-backend-spring-boot/src/main/java/com/lexpay/api/entity/Lawyer.java
+/Users/air/Desktop/projects/backend sites/thelexpay-backend-spring-boot/src/main/java/com/lexpay/api/entity/PasswordResetToken.java
+/Users/air/Desktop/projects/backend sites/thelexpay-backend-spring-boot/src/main/java/com/lexpay/api/entity/SubTask.java
+/Users/air/Desktop/projects/backend sites/thelexpay-backend-spring-boot/src/main/java/com/lexpay/api/entity/Task.java
+/Users/air/Desktop/projects/backend sites/thelexpay-backend-spring-boot/src/main/java/com/lexpay/api/entity/TaskScale.java
+/Users/air/Desktop/projects/backend sites/thelexpay-backend-spring-boot/src/main/java/com/lexpay/api/entity/Transaction.java
+/Users/air/Desktop/projects/backend sites/thelexpay-backend-spring-boot/src/main/java/com/lexpay/api/entity/User.java
+/Users/air/Desktop/projects/backend sites/thelexpay-backend-spring-boot/src/main/java/com/lexpay/api/entity/enums/BillStatus.java
+/Users/air/Desktop/projects/backend sites/thelexpay-backend-spring-boot/src/main/java/com/lexpay/api/entity/enums/EntityStatus.java
+/Users/air/Desktop/projects/backend sites/thelexpay-backend-spring-boot/src/main/java/com/lexpay/api/entity/enums/PaymentMethod.java
+/Users/air/Desktop/projects/backend sites/thelexpay-backend-spring-boot/src/main/java/com/lexpay/api/entity/enums/TransactionStatus.java
+/Users/air/Desktop/projects/backend sites/thelexpay-backend-spring-boot/src/main/java/com/lexpay/api/entity/enums/UserRole.java
+/Users/air/Desktop/projects/backend sites/thelexpay-backend-spring-boot/src/main/java/com/lexpay/api/entity/enums/UserStatus.java
+/Users/air/Desktop/projects/backend sites/thelexpay-backend-spring-boot/src/main/java/com/lexpay/api/repository/BillRepository.java
+/Users/air/Desktop/projects/backend sites/thelexpay-backend-spring-boot/src/main/java/com/lexpay/api/repository/CalendarEventRepository.java
+/Users/air/Desktop/projects/backend sites/thelexpay-backend-spring-boot/src/main/java/com/lexpay/api/repository/ClientRepository.java
+/Users/air/Desktop/projects/backend sites/thelexpay-backend-spring-boot/src/main/java/com/lexpay/api/repository/ClientTypeRepository.java
+/Users/air/Desktop/projects/backend sites/thelexpay-backend-spring-boot/src/main/java/com/lexpay/api/repository/LawFirmRepository.java
+/Users/air/Desktop/projects/backend sites/thelexpay-backend-spring-boot/src/main/java/com/lexpay/api/repository/LawyerRepository.java
+/Users/air/Desktop/projects/backend sites/thelexpay-backend-spring-boot/src/main/java/com/lexpay/api/repository/PasswordResetTokenRepository.java
+/Users/air/Desktop/projects/backend sites/thelexpay-backend-spring-boot/src/main/java/com/lexpay/api/repository/SubTaskRepository.java
+/Users/air/Desktop/projects/backend sites/thelexpay-backend-spring-boot/src/main/java/com/lexpay/api/repository/TaskRepository.java
+/Users/air/Desktop/projects/backend sites/thelexpay-backend-spring-boot/src/main/java/com/lexpay/api/repository/TaskScaleRepository.java
+/Users/air/Desktop/projects/backend sites/thelexpay-backend-spring-boot/src/main/java/com/lexpay/api/repository/TransactionRepository.java
+/Users/air/Desktop/projects/backend sites/thelexpay-backend-spring-boot/src/main/java/com/lexpay/api/repository/UserRepository.java
+/Users/air/Desktop/projects/backend sites/thelexpay-backend-spring-boot/src/main/java/com/lexpay/api/security/AppUserDetailsService.java
+/Users/air/Desktop/projects/backend sites/thelexpay-backend-spring-boot/src/main/java/com/lexpay/api/security/AuthUser.java
+/Users/air/Desktop/projects/backend sites/thelexpay-backend-spring-boot/src/main/java/com/lexpay/api/security/CurrentUser.java
+/Users/air/Desktop/projects/backend sites/thelexpay-backend-spring-boot/src/main/java/com/lexpay/api/security/JwtAuthenticationFilter.java
+/Users/air/Desktop/projects/backend sites/thelexpay-backend-spring-boot/src/main/java/com/lexpay/api/security/JwtService.java
+/Users/air/Desktop/projects/backend sites/thelexpay-backend-spring-boot/src/main/java/com/lexpay/api/service/AuthService.java
+/Users/air/Desktop/projects/backend sites/thelexpay-backend-spring-boot/src/main/java/com/lexpay/api/service/BillPdfService.java
+/Users/air/Desktop/projects/backend sites/thelexpay-backend-spring-boot/src/main/java/com/lexpay/api/service/BillService.java
+/Users/air/Desktop/projects/backend sites/thelexpay-backend-spring-boot/src/main/java/com/lexpay/api/service/CalendarService.java
+/Users/air/Desktop/projects/backend sites/thelexpay-backend-spring-boot/src/main/java/com/lexpay/api/service/ClientService.java
+/Users/air/Desktop/projects/backend sites/thelexpay-backend-spring-boot/src/main/java/com/lexpay/api/service/ClientTypeService.java
+/Users/air/Desktop/projects/backend sites/thelexpay-backend-spring-boot/src/main/java/com/lexpay/api/service/DashboardService.java
+/Users/air/Desktop/projects/backend sites/thelexpay-backend-spring-boot/src/main/java/com/lexpay/api/service/DtoMapper.java
+/Users/air/Desktop/projects/backend sites/thelexpay-backend-spring-boot/src/main/java/com/lexpay/api/service/LawFirmService.java
+/Users/air/Desktop/projects/backend sites/thelexpay-backend-spring-boot/src/main/java/com/lexpay/api/service/LawyerService.java
+/Users/air/Desktop/projects/backend sites/thelexpay-backend-spring-boot/src/main/java/com/lexpay/api/service/ProfileService.java
+/Users/air/Desktop/projects/backend sites/thelexpay-backend-spring-boot/src/main/java/com/lexpay/api/service/TaskScaleService.java
+/Users/air/Desktop/projects/backend sites/thelexpay-backend-spring-boot/src/main/java/com/lexpay/api/service/TransactionService.java
+/Users/air/Desktop/projects/backend sites/thelexpay-backend-spring-boot/src/main/java/com/lexpay/api/service/UserService.java

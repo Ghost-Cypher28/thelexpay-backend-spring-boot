@@ -20,7 +20,7 @@ import org.springframework.web.bind.annotation.ResponseStatus;
 import org.springframework.web.bind.annotation.RestController;
 
 @RestController
-@RequestMapping("/api/lawyers")
+@RequestMapping("/api/v1/lawyers")
 public class LawyerController {
 
     private final LawyerService lawyerService;

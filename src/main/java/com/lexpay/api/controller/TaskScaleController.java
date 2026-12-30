@@ -10,7 +10,7 @@ import org.springframework.web.bind.annotation.RestController;
 import java.util.List;
 
 @RestController
-@RequestMapping("/api/task-scales")
+@RequestMapping("/api/v1/task-scales")
 public class TaskScaleController {
 
     private final TaskScaleService taskScaleService;
